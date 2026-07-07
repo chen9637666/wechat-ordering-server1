@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: wechat-ordering-server
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node app.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: DB_PATH
+        value: /opt/render/project/src/data/wechat_ordering.db
